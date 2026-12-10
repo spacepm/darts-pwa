@@ -1,5 +1,5 @@
 // Darts service worker – všetko z precache, offline-first. Verzia sa mení pri každom builde.
-const VERSION = "1be95fc6da";
+const VERSION = "d21cc7a139";
 const CACHE = "darts-pwa-" + VERSION;
 const ASSETS = ["./","./index.html","./app.js","./app.css","./manifest.webmanifest","./icons/apple-touch-icon.png","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable-512.png"];
 self.addEventListener("install", (e) => {
