@@ -1,8 +1,8 @@
 {
   "name": "Darts",
   "short_name": "Darts",
-  "description": "Počítadlo X01 – klávesnica, checkout tipy, ukladanie do databázy hier",
-  "lang": "sk",
+  "description": "X01 scorer – keypad, checkout hints, saving to the game database",
+  "lang": "en",
   "id": "./",
   "start_url": "./",
   "scope": "./",
